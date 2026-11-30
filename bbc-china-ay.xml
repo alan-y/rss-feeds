@@ -10,19 +10,11 @@
       <link>https://www.bbc.co.uk/news/world/asia/china</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 09:57:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:10:21 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/world/asia/china/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
-    <item>
-      <title><![CDATA[Kim Jong Un to visit China, says state media]]></title>
-      <description><![CDATA[This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo</guid>
-      <pubDate>Mon, 30 Nov 2026 09:53:36 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"/>
-    </item>
     <item>
       <title><![CDATA[Blaze at Hong Kong warehouse triggers probe and inspections]]></title>
       <description><![CDATA[The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.]]></description>
@@ -78,14 +70,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwn70vrjlg8ro</guid>
       <pubDate>Thu, 19 Nov 2026 17:55:15 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1f4/live/f36e5af0-e448-11f1-99a1-253766e7ad8b.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[This is a remarkable diplomatic moment for China's Xi - but it comes with pitfalls]]></title>
-      <description><![CDATA[The meeting comes with challenges as there are things Xi does not appear keen to discuss with Putin and Trump.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cr9d75we51j1o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr9d75we51j1o</guid>
-      <pubDate>Thu, 19 Nov 2026 04:42:52 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07ac/live/bcaff6a0-e3cf-11f1-a266-6b47da5e73cc.jpg"/>
     </item>
   </channel>
 </rss>
