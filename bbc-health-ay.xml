@@ -10,11 +10,19 @@
       <link>https://www.bbc.co.uk/news/health</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 23:58:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:44:47 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[Heart surgeon linked to seven patient deaths sacked by NHS]]></title>
+      <description><![CDATA[Karen Booth carried out operations she was not skilled enough to perform, an investigation found.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo</guid>
+      <pubDate>Sat, 05 Dec 2026 06:05:01 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png"/>
+    </item>
     <item>
       <title><![CDATA[What you eat could be making your hangovers worse - four meal swaps to try instead]]></title>
       <description><![CDATA[Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night]]></description>
@@ -102,14 +110,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o</guid>
       <pubDate>Fri, 27 Nov 2026 09:57:37 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/569b/live/83ef8790-ea37-11f1-a094-5fdc692f3e33.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[Reform UK pledges to scrap hospital parking fees in England]]></title>
-      <description><![CDATA[The party says it would compensate NHS trusts for lost fees by charging foreign nationals more for care.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cw62pn8mdn39o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw62pn8mdn39o</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:41 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9f8/live/450af620-e9fd-11f1-976c-6d185a1abdb9.png"/>
     </item>
     <item>
       <title><![CDATA[Welsh gender service review finds five patients unsuitable for surgery, with 21 to go ahead]]></title>
