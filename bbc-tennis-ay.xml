@@ -10,11 +10,19 @@
       <link>https://www.bbc.co.uk/sport/tennis</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 02:24:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:15:23 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/sport/tennis/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA['Sad day for tennis' - GB's Patten on men's doubles cuts]]></title>
+      <description><![CDATA[Britain's world number one Henry Patten says doubles players will lose their jobs as a result of changes made by the men's tour.]]></description>
+      <link>https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo</guid>
+      <pubDate>Thu, 10 Dec 2026 16:39:13 GMT</pubDate>
+      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8da/live/b7f18f90-f4b7-11f1-adce-d13ac0b54061.jpg"/>
+    </item>
     <item>
       <title><![CDATA[Raducanu set for Grand Slam return in Australia]]></title>
       <description><![CDATA[Former British number one Emma Raducanu is named on the entry list for the Australian Open in January.]]></description>
@@ -22,14 +30,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo</guid>
       <pubDate>Wed, 09 Dec 2026 10:36:09 GMT</pubDate>
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c436/live/467d7610-f3ba-11f1-b002-47edb454bc46.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[ATP Tour to reduce doubles prize money from 2028]]></title>
-      <description><![CDATA[The ATP has announced that the share of prize money to doubles players will be reduced from 20% to 15% from 2028. ]]></description>
-      <link>https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo</guid>
-      <pubDate>Wed, 09 Dec 2026 23:30:45 GMT</pubDate>
-      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/39d39c20-f426-11f1-98bd-7b8833281694.jpg"/>
     </item>
     <item>
       <title><![CDATA[Kyrgios denies Cash claims of misogynistic abuse]]></title>
@@ -40,20 +40,20 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6911/live/43912320-f21b-11f1-805c-8fbfca3a3de6.jpg"/>
     </item>
     <item>
-      <title><![CDATA[Kyrgios to return from doping ban on 12 December]]></title>
-      <description><![CDATA[Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 December.]]></description>
-      <link>https://www.bbc.co.uk/sport/tennis/articles/cj4gn0lqr07vo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cj4gn0lqr07vo</guid>
-      <pubDate>Fri, 04 Dec 2026 07:37:33 GMT</pubDate>
-      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1724/live/3f9db2c0-efb3-11f1-b8d8-69eda37c74e8.jpg"/>
-    </item>
-    <item>
       <title><![CDATA['Like Hogwarts' - why rising female tennis stars are off to US colleges]]></title>
       <description><![CDATA[BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system.]]></description>
       <link>https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro</guid>
       <pubDate>Wed, 02 Dec 2026 07:25:46 GMT</pubDate>
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc86/live/aaae7a40-e72a-11f1-99b6-a35a62fa4264.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA[Kyrgios to return from doping ban on 12 December]]></title>
+      <description><![CDATA[Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 December.]]></description>
+      <link>https://www.bbc.co.uk/sport/tennis/articles/cj4gn0lqr07vo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cj4gn0lqr07vo</guid>
+      <pubDate>Fri, 04 Dec 2026 07:37:33 GMT</pubDate>
+      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1724/live/3f9db2c0-efb3-11f1-b8d8-69eda37c74e8.jpg"/>
     </item>
     <item>
       <title><![CDATA[Italy beat Spain in doubles decider to lift Davis Cup]]></title>
@@ -80,20 +80,20 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/158b/live/b2eb4a70-ed7f-11f1-b51d-fbf7c298adc7.jpg"/>
     </item>
     <item>
-      <title><![CDATA[GB's Smith ends captaincy 'I could only dream of' - and Trotman is likely replacement]]></title>
-      <description><![CDATA[Leon Smith looks back at his time as Britain's Davis Cup captain, including their stunning 2015 triumph.]]></description>
-      <link>https://www.bbc.co.uk/sport/tennis/articles/cqlym4j2g7evo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cqlym4j2g7evo</guid>
-      <pubDate>Sun, 29 Nov 2026 09:01:32 GMT</pubDate>
-      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92db/live/112c31f0-ebd0-11f1-a094-5fdc692f3e33.jpg"/>
-    </item>
-    <item>
       <title><![CDATA['Too good' - Alcaraz beats Cobolli to set up Davis Cup doubles decider]]></title>
       <description><![CDATA[Spain's Carlos Alcaraz sees off Italy's Flavio Cobolli to level the final of the Davis Cup final and set up a doubles decider.]]></description>
       <link>https://www.bbc.co.uk/sport/tennis/videos/cq62p5dn6y22o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/videos/cq62p5dn6y22o</guid>
       <pubDate>Sun, 29 Nov 2026 19:58:46 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cbd/live/1b924410-ec2d-11f1-a094-5fdc692f3e33.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA[GB's Smith ends captaincy 'I could only dream of' - and Trotman is likely replacement]]></title>
+      <description><![CDATA[Leon Smith looks back at his time as Britain's Davis Cup captain, including their stunning 2015 triumph.]]></description>
+      <link>https://www.bbc.co.uk/sport/tennis/articles/cqlym4j2g7evo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cqlym4j2g7evo</guid>
+      <pubDate>Sun, 29 Nov 2026 09:01:32 GMT</pubDate>
+      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92db/live/112c31f0-ebd0-11f1-a094-5fdc692f3e33.jpg"/>
     </item>
     <item>
       <title><![CDATA['Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final]]></title>
@@ -104,20 +104,20 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f21/live/1e4d3580-eb55-11f1-9cf7-135cfa88f02c.jpg"/>
     </item>
     <item>
-      <title><![CDATA[GB win doubles decider to reach Davis Cup semi-finals for first time since 2019]]></title>
-      <description><![CDATA[Great Britain advance to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski win a decisive doubles tie against Germany in Bologna.]]></description>
-      <link>https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo</guid>
-      <pubDate>Thu, 26 Nov 2026 17:20:42 GMT</pubDate>
-      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/329b/live/596995c0-e9aa-11f1-a094-5fdc692f3e33.jpg"/>
-    </item>
-    <item>
       <title><![CDATA[Knee surgery rules Sinner out of Australian Open]]></title>
       <description><![CDATA[Jannik Sinner is ruled out of the Australian Open in January following an operation on his knee.]]></description>
       <link>https://www.bbc.co.uk/sport/tennis/articles/c6x29q88r9v5o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c6x29q88r9v5o</guid>
       <pubDate>Thu, 26 Nov 2026 07:19:13 GMT</pubDate>
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fffc/live/9feaf420-e965-11f1-82b3-2f50a9074536.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA[GB win doubles decider to reach Davis Cup semi-finals for first time since 2019]]></title>
+      <description><![CDATA[Great Britain advance to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski win a decisive doubles tie against Germany in Bologna.]]></description>
+      <link>https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c5m2lvevrk1mo</guid>
+      <pubDate>Thu, 26 Nov 2026 17:20:42 GMT</pubDate>
+      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/329b/live/596995c0-e9aa-11f1-a094-5fdc692f3e33.jpg"/>
     </item>
     <item>
       <title><![CDATA[Rinderknech denies refusing doping test]]></title>
@@ -150,6 +150,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c60evlendg0jo</guid>
       <pubDate>Sun, 22 Nov 2026 20:15:48 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6175/live/8a046a50-e6aa-11f1-b45e-bf1e220bd648.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA['Right time' for Smith exit - but Murray not ready for role]]></title>
+      <description><![CDATA[Leon Smith steps down as Britain's Davis Cup captain after almost 17 years, but "standout candidate" Andy Murray is unlikely to replace him.]]></description>
+      <link>https://www.bbc.co.uk/sport/tennis/articles/cvze7d03880ko?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cvze7d03880ko</guid>
+      <pubDate>Fri, 20 Nov 2026 17:47:38 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38df/live/032d4920-e506-11f1-b40b-5f46e8cf687c.jpg"/>
     </item>
     <item>
       <title><![CDATA[Brilliant Musetti beats Jodar in incredible Davis Cup encounter]]></title>
@@ -192,14 +200,6 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c012/live/254481e0-e99d-11f1-99a1-253766e7ad8b.jpg"/>
     </item>
     <item>
-      <title><![CDATA['Right time' for Smith exit - but Murray not ready for role]]></title>
-      <description><![CDATA[Leon Smith steps down as Britain's Davis Cup captain after almost 17 years, but "standout candidate" Andy Murray is unlikely to replace him.]]></description>
-      <link>https://www.bbc.co.uk/sport/tennis/articles/cvze7d03880ko?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cvze7d03880ko</guid>
-      <pubDate>Fri, 20 Nov 2026 17:47:38 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38df/live/032d4920-e506-11f1-b40b-5f46e8cf687c.jpg"/>
-    </item>
-    <item>
       <title><![CDATA[Tennis the saviour for player who tried to take own life before Wimbledon]]></title>
       <description><![CDATA[Swiss player Leandro Riedi tried to take his own life days before playing at Wimbledon in 2024. Now he wants to tell his story.]]></description>
       <link>https://www.bbc.co.uk/sport/tennis/articles/cm5y18p5v12yo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -238,6 +238,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c61740145y7wo</guid>
       <pubDate>Sun, 15 Nov 2026 23:18:38 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69dd/live/afd408a0-e1a8-11f1-b0a4-450a350911f4.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA[Andreeva wins 11 games in a row to thrash Sabalenka at WTA Finals]]></title>
+      <description><![CDATA[Mirra Andreeva wins 11 games in a row to thrash world number two Aryna Sabalenka and reach the last four at the WTA Finals.]]></description>
+      <link>https://www.bbc.co.uk/sport/tennis/articles/cq1md03gz0zvo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cq1md03gz0zvo</guid>
+      <pubDate>Thu, 12 Nov 2026 00:48:23 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8725/live/44698a50-deaa-11f1-b441-2b33b063138f.jpg"/>
     </item>
     <item>
       <title><![CDATA[Norrie holds nerve to beat Struff in Davis Cup quarter-final]]></title>
