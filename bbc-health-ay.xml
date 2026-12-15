@@ -10,11 +10,19 @@
       <link>https://www.bbc.co.uk/news/health</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 10:00:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:44:38 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[Stories of social care failings enough to make blood boil, says government review]]></title>
+      <description><![CDATA[Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqe87xknz10wo</guid>
+      <pubDate>Tue, 15 Dec 2026 07:03:36 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a62/live/f1d16070-f857-11f1-a177-cdd300155b36.jpg"/>
+    </item>
     <item>
       <title><![CDATA[Outdated 'no water' advice for surgery patients scrapped by NHS]]></title>
       <description><![CDATA[Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.]]></description>
@@ -104,14 +112,6 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg"/>
     </item>
     <item>
-      <title><![CDATA[Allow scientists to experiment on more advanced embryos, says major report]]></title>
-      <description><![CDATA[Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say. ]]></description>
-      <link>https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck987mpr504do</guid>
-      <pubDate>Tue, 08 Dec 2026 00:28:25 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4edf/live/75710b40-f2d3-11f1-a094-5fdc692f3e33.jpg"/>
-    </item>
-    <item>
       <title><![CDATA[Children struggling with grief deserve better support, says woman who lost dad]]></title>
       <description><![CDATA[Hannah is calling for more support for children struggling with grief after losing her own father.]]></description>
       <link>https://www.bbc.co.uk/news/articles/c6y49l3n5q0xo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -142,14 +142,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwvg2m231qepo</guid>
       <pubDate>Fri, 11 Dec 2026 16:42:02 GMT</pubDate>
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ea/live/afcefbc0-f581-11f1-9aeb-93c1e64a38f2.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA['Supply disruptions' to some HRT products ]]></title>
-      <description><![CDATA[The Department of Health said it understands "the impact medicine shortages can have on patients but wants to assure patients affected that a wide range of HRT medications remain available". ]]></description>
-      <link>https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo</guid>
-      <pubDate>Fri, 11 Dec 2026 15:31:53 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d139/live/6d96ab70-f547-11f1-a11e-7d1d67700488.jpg"/>
     </item>
     <item>
       <title><![CDATA['We called it our morning coffee': The deadly rise of cocaine in everyday life]]></title>
@@ -206,6 +198,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmx201qxzx4yo</guid>
       <pubDate>Sun, 13 Dec 2026 07:11:04 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b2a/live/c4a9bfa0-f3c2-11f1-aa6d-cfaee771ca81.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA['Supply disruptions' to some HRT products ]]></title>
+      <description><![CDATA[The Department of Health said it understands "the impact medicine shortages can have on patients but wants to assure patients affected that a wide range of HRT medications remain available". ]]></description>
+      <link>https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo</guid>
+      <pubDate>Fri, 11 Dec 2026 15:31:53 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d139/live/6d96ab70-f547-11f1-a11e-7d1d67700488.jpg"/>
     </item>
     <item>
       <title><![CDATA[Women waiting months in Scotland for contraception appointments]]></title>

@@ -10,11 +10,27 @@
       <link>https://www.bbc.co.uk/news/world/asia/china</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 10:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:44:41 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/world/asia/china/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[Beijing to Balmoral: Is UK entering a new era with China?]]></title>
+      <description><![CDATA[Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cje396zeqydeo</guid>
+      <pubDate>Tue, 15 Dec 2026 06:10:48 GMT</pubDate>
+      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f480/live/84dd0c60-f84f-11f1-ae46-4134ff9a5fd1.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA[Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack]]></title>
+      <description><![CDATA[Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15,  will face charges in family court.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o</guid>
+      <pubDate>Mon, 14 Dec 2026 22:25:15 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg"/>
+    </item>
     <item>
       <title><![CDATA[500 applications and no luck: A top student's battle to find a job in China]]></title>
       <description><![CDATA[For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.]]></description>
@@ -48,14 +64,6 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg"/>
     </item>
     <item>
-      <title><![CDATA[Mamdani apologised for response to subway attack, community leaders say]]></title>
-      <description><![CDATA[The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3y0x45nk08ro</guid>
-      <pubDate>Thu, 10 Dec 2026 17:31:39 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"/>
-    </item>
-    <item>
       <title><![CDATA[She spent millions on her ex-husband and his family - then they brutally killed her]]></title>
       <description><![CDATA[The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.]]></description>
       <link>https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&amp;at_campaign=rss</link>
@@ -70,14 +78,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o</guid>
       <pubDate>Thu, 03 Dec 2026 07:15:29 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[A renovation was meant to improve these Hong Kong homes - it ended in a blaze that killed 168]]></title>
-      <description><![CDATA[A year after one of Hong Kong's deadliest fires, families left behind are still waiting for justice.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cqx2wrkyrdn8o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqx2wrkyrdn8o</guid>
-      <pubDate>Wed, 25 Nov 2026 23:26:50 GMT</pubDate>
-      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b16/live/b6eddfc0-e8c5-11f1-ac76-db9e97f93d67.jpg"/>
     </item>
   </channel>
 </rss>
