@@ -10,11 +10,19 @@
       <link>https://www.bbc.co.uk/news/health</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 03:58:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:25:44 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery]]></title>
+      <description><![CDATA[The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwdr117m45pvo</guid>
+      <pubDate>Fri, 18 Dec 2026 10:22:03 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg"/>
+    </item>
     <item>
       <title><![CDATA[Flu warning ahead of Christmas parties ]]></title>
       <description><![CDATA[Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.]]></description>
@@ -112,19 +120,19 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4228/live/bf4491c0-f4c6-11f1-a177-cdd300155b36.jpg"/>
     </item>
     <item>
-      <title><![CDATA[A £17 foundation bought online left a burning rash. Here's how to spot fake make-up]]></title>
-      <description><![CDATA[Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes. ]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo</guid>
-      <pubDate>Thu, 10 Dec 2026 12:03:26 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e710/live/29b93c70-f4a6-11f1-8195-9b194497d3ab.png"/>
+      <title><![CDATA[Women urged not to stop contraception over brain tumour fears]]></title>
+      <description><![CDATA[The college has updated guidance on contraceptive methods containing progestogens after a small risk of rare brain tumour was identified.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cw20xxpvxe7eo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw20xxpvxe7eo</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:49 GMT</pubDate>
+      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2fa/live/d61fb850-fa40-11f1-9bf3-3358e77b22d3.jpg"/>
     </item>
     <item>
       <title><![CDATA['We're tackling mental health, not crime': Why police want to stop answering these 999 calls]]></title>
       <description><![CDATA[Police Scotland says officers are spending too much time responding to mental health emergencies.]]></description>
       <link>https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo</guid>
-      <pubDate>Thu, 17 Dec 2026 23:13:15 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 05:58:59 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e732/live/187221c0-f9f6-11f1-857b-116d6e26972c.jpg"/>
     </item>
     <item>
@@ -142,14 +150,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxg5rrer50vno</guid>
       <pubDate>Thu, 17 Dec 2026 17:02:30 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc8/live/2b50a740-fa36-11f1-9ac5-d55a3ed42023.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[The dads trading school-run hair nightmares for lessons in plaits]]></title>
-      <description><![CDATA[The Dad Do Club was created to help men learn how do to their daughters hair.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cw2030z0d75po?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw2030z0d75po</guid>
-      <pubDate>Thu, 17 Dec 2026 14:07:02 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1d5/live/0e35c400-fa23-11f1-91c1-c7d81c9d339a.jpg"/>
     </item>
     <item>
       <title><![CDATA['I panic at parties': How to cope with social anxiety at Christmas]]></title>
@@ -174,6 +174,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqly4dgdplg3o</guid>
       <pubDate>Sat, 12 Dec 2026 02:03:00 GMT</pubDate>
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99dd/live/8aee4430-f547-11f1-a177-cdd300155b36.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA[A £17 foundation bought online left a burning rash. Here's how to spot fake make-up]]></title>
+      <description><![CDATA[Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes. ]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo</guid>
+      <pubDate>Thu, 10 Dec 2026 12:03:26 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e710/live/29b93c70-f4a6-11f1-8195-9b194497d3ab.png"/>
     </item>
     <item>
       <title><![CDATA[Is it safe for teens to lift weights? What the evidence says]]></title>
@@ -230,14 +238,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw20x8851mpeo</guid>
       <pubDate>Fri, 11 Dec 2026 06:15:26 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0141/live/e694fd10-f53d-11f1-9603-853cf5de6bc0.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[Warnings over surgeon years before he was stopped]]></title>
-      <description><![CDATA[A BBC investigation finds concerns about Tony Dixon were raised years before he was suspended.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/c3dx1yv478r8o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3dx1yv478r8o</guid>
-      <pubDate>Fri, 11 Dec 2026 06:11:46 GMT</pubDate>
-      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48d3/live/7b2cf5f0-f222-11f1-a094-5fdc692f3e33.png"/>
     </item>
     <item>
       <title><![CDATA[New £200,000 fund to help more people get active]]></title>
