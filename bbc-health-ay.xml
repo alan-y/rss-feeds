@@ -10,7 +10,7 @@
       <link>https://www.bbc.co.uk/news/health</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 10:59:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:46:31 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
@@ -112,6 +112,14 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c77a/live/f2c5fe10-f540-11f1-8195-9b194497d3ab.jpg"/>
     </item>
     <item>
+      <title><![CDATA[Family of boy, 12, who died after cardiac arrests say they were 'let down at every point']]></title>
+      <description><![CDATA[Harrison Angell-Chapman suffered multiple cardiac arrests days after going to his GP.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/crq5v5ddgn7wo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crq5v5ddgn7wo</guid>
+      <pubDate>Sat, 19 Dec 2026 07:14:08 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c308/live/3ec33480-fb28-11f1-b476-73bd23d0bc34.jpg"/>
+    </item>
+    <item>
       <title><![CDATA[Welsh gender service review finds 10 out of 57 patients unsuitable for surgery]]></title>
       <description><![CDATA[Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.]]></description>
       <link>https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -134,14 +142,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo</guid>
       <pubDate>Fri, 18 Dec 2026 05:58:59 GMT</pubDate>
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a952/live/b6bc2e70-fafa-11f1-80c4-a99833a66197.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[Comedian Rhod Gilbert paid off my overdraft, says BBC's Elis James]]></title>
-      <description><![CDATA[The 58-year-old comedian says he is "embracing life" following his successful cancer treatment in Cardiff.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/c8e3969k2r59o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c8e3969k2r59o</guid>
-      <pubDate>Thu, 17 Dec 2026 18:31:52 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7be/live/03dd0170-fa4c-11f1-b462-6bbda1ac84cb.png"/>
     </item>
     <item>
       <title><![CDATA['I feel like a beggar' - the financial burden cancer patients face in Kenya]]></title>
