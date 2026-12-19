@@ -10,11 +10,19 @@
       <link>https://www.bbc.co.uk/news/health</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 00:06:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:25:38 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief']]></title>
+      <description><![CDATA[The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo</guid>
+      <pubDate>Sat, 19 Dec 2026 04:28:08 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg"/>
+    </item>
     <item>
       <title><![CDATA[Girlfriend will help choose my new eyes, says blind BBC journalist after surgery]]></title>
       <description><![CDATA[The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.]]></description>
@@ -112,14 +120,6 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/f1fe8d70-f492-11f1-8195-9b194497d3ab.jpg"/>
     </item>
     <item>
-      <title><![CDATA[Flu cases in hospital hit record high as NHS warns of tough winter]]></title>
-      <description><![CDATA[The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck782yeq4nw5o</guid>
-      <pubDate>Thu, 10 Dec 2026 14:31:08 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4228/live/bf4491c0-f4c6-11f1-a177-cdd300155b36.jpg"/>
-    </item>
-    <item>
       <title><![CDATA[Welsh gender service review finds 10 out of 57 patients unsuitable for surgery]]></title>
       <description><![CDATA[Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.]]></description>
       <link>https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -152,6 +152,14 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7be/live/03dd0170-fa4c-11f1-b462-6bbda1ac84cb.png"/>
     </item>
     <item>
+      <title><![CDATA['I feel like a beggar' - the financial burden cancer patients face in Kenya]]></title>
+      <description><![CDATA[A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cme36n37y96yo</guid>
+      <pubDate>Sat, 19 Dec 2026 00:28:59 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7795/live/91d21850-fad1-11f1-b462-6bbda1ac84cb.jpg"/>
+    </item>
+    <item>
       <title><![CDATA['I panic at parties': How to cope with social anxiety at Christmas]]></title>
       <description><![CDATA[While Christmas is often an exciting time, for those with social anxiety it can be stressful to navigate.]]></description>
       <link>https://www.bbc.co.uk/news/articles/c6d71p8139wwo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -174,14 +182,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqly4dgdplg3o</guid>
       <pubDate>Sat, 12 Dec 2026 02:03:00 GMT</pubDate>
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99dd/live/8aee4430-f547-11f1-a177-cdd300155b36.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[A £17 foundation bought online left a burning rash. Here's how to spot fake make-up]]></title>
-      <description><![CDATA[Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes. ]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo</guid>
-      <pubDate>Thu, 10 Dec 2026 12:03:26 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e710/live/29b93c70-f4a6-11f1-8195-9b194497d3ab.png"/>
     </item>
     <item>
       <title><![CDATA[Is it safe for teens to lift weights? What the evidence says]]></title>
