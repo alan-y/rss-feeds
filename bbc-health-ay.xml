@@ -10,7 +10,7 @@
       <link>https://www.bbc.co.uk/news/health</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 19:30:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:31:17 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
@@ -112,6 +112,14 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c77a/live/f2c5fe10-f540-11f1-8195-9b194497d3ab.jpg"/>
     </item>
     <item>
+      <title><![CDATA[Doctors could have saved my husband's life - but they let him die]]></title>
+      <description><![CDATA[Raymond Morris needed urgent bowel surgery but doctors decided not to operate.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6lym3mzexzgo</guid>
+      <pubDate>Sat, 19 Dec 2026 22:01:06 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg"/>
+    </item>
+    <item>
       <title><![CDATA['Male menopause' symptoms ignored and dismissed, say men affected]]></title>
       <description><![CDATA[Symptoms can be caused by a slow decline in testosterone but there is a lack of awareness, campaigners say.]]></description>
       <link>https://www.bbc.co.uk/news/articles/cq1j633rpwn0o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -134,14 +142,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o</guid>
       <pubDate>Fri, 18 Dec 2026 19:02:05 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84ff/live/21449610-b76c-11f1-a430-4d16ee157c41.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[Women urged not to stop contraception over brain tumour fears]]></title>
-      <description><![CDATA[The college has updated guidance on contraceptive methods containing progestogens after a small risk of rare brain tumour was identified.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cw20xxpvxe7eo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw20xxpvxe7eo</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:49 GMT</pubDate>
-      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2fa/live/d61fb850-fa40-11f1-9bf3-3358e77b22d3.jpg"/>
     </item>
     <item>
       <title><![CDATA['I feel like a beggar' - the financial burden cancer patients face in Kenya]]></title>
@@ -206,6 +206,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmly77yjwxz2o</guid>
       <pubDate>Fri, 18 Dec 2026 16:49:22 GMT</pubDate>
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58e7/live/a4154600-fb02-11f1-a65e-c357c97eeb8b.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA[Women urged not to stop contraception over brain tumour fears]]></title>
+      <description><![CDATA[The college has updated guidance on contraceptive methods containing progestogens after a small risk of rare brain tumour was identified.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cw20xxpvxe7eo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw20xxpvxe7eo</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:49 GMT</pubDate>
+      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2fa/live/d61fb850-fa40-11f1-9bf3-3358e77b22d3.jpg"/>
     </item>
     <item>
       <title><![CDATA[Woman fears contraceptive jab she had for 20 years could have caused her brain tumours]]></title>
