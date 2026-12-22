@@ -10,11 +10,19 @@
       <link>https://www.bbc.co.uk/news/health</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 18:00:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:45:07 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[Source of Mers virus cases in China remains unexplained]]></title>
+      <description><![CDATA[No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjn55ze74y5vo</guid>
+      <pubDate>Tue, 22 Dec 2026 18:28:47 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg"/>
+    </item>
     <item>
       <title><![CDATA[Key baby checks carried out by less qualified staff in parts of England, analysis finds]]></title>
       <description><![CDATA[Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.]]></description>
@@ -104,12 +112,12 @@
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11eb/live/570f6140-f55f-11f1-a67a-55122d942ca0.jpg"/>
     </item>
     <item>
-      <title><![CDATA[More than £9bn lost to Covid fraud still to be recovered, MPs warn]]></title>
-      <description><![CDATA[MPs want a full investigation into claims of corruption and favouritism in procurement contracts.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o</guid>
-      <pubDate>Fri, 11 Dec 2026 01:34:21 GMT</pubDate>
-      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5102/live/ed295970-f2f7-11f1-9563-dd8fe5256796.png"/>
+      <title><![CDATA['Significant number of gaps' in Christmas pharmacy rotas]]></title>
+      <description><![CDATA[A large number of pharmacies across Northern Ireland are still left without cover for the Christmas period.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/c6y443d2ln57o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6y443d2ln57o</guid>
+      <pubDate>Tue, 22 Dec 2026 19:03:06 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdec/live/4a536210-01ab-11f1-9972-d3f265c101c6.jpg"/>
     </item>
     <item>
       <title><![CDATA[A&E waiting times target missed ahead of busy festive period]]></title>
@@ -279,6 +287,14 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv5y12pelzkro</guid>
       <pubDate>Thu, 03 Dec 2026 11:22:38 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdc9/live/29d8f880-ef0b-11f1-bd44-5519a705eaf5.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA[More than £9bn lost to Covid fraud still to be recovered, MPs warn]]></title>
+      <description><![CDATA[MPs want a full investigation into claims of corruption and favouritism in procurement contracts.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o</guid>
+      <pubDate>Fri, 11 Dec 2026 01:34:21 GMT</pubDate>
+      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5102/live/ed295970-f2f7-11f1-9563-dd8fe5256796.png"/>
     </item>
     <item>
       <title><![CDATA[Early flu surge sees record number of patients in hospital for this time of year]]></title>
