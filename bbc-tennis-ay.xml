@@ -10,11 +10,19 @@
       <link>https://www.bbc.co.uk/sport/tennis</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 03:04:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:22:42 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/sport/tennis/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[Santillan given record ban for doping offences]]></title>
+      <description><![CDATA[Japan's Akira Santillan receives a record seven-year suspension by the International Tennis Integrity Agency for doping offences.]]></description>
+      <link>https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o</guid>
+      <pubDate>Wed, 23 Dec 2026 07:40:33 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1293/live/16684270-fea0-11f1-a986-a1980be45793.jpg"/>
+    </item>
     <item>
       <title><![CDATA[Trotman succeeds Smith as GB's Davis Cup captain]]></title>
       <description><![CDATA[James Trotman succeeds the long-serving Leon Smith as Great Britain's Davis Cup captain.]]></description>
@@ -48,14 +56,6 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b3a/live/400bbab0-fd44-11f1-846a-eb263a05727a.jpg"/>
     </item>
     <item>
-      <title><![CDATA[Former tennis chief banned for 18 years for match-fixing]]></title>
-      <description><![CDATA[A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.]]></description>
-      <link>https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o</guid>
-      <pubDate>Wed, 16 Dec 2026 06:02:35 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d0b/live/a9f373c0-f8a6-11f1-94a5-a7bbb50a8a75.jpg"/>
-    </item>
-    <item>
       <title><![CDATA[Cruz Hewitt - son of Lleyton - given Australian Open wildcard]]></title>
       <description><![CDATA[Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open after receiving a wildcard.]]></description>
       <link>https://www.bbc.co.uk/sport/tennis/articles/c6gqxdwg2v74o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -64,12 +64,12 @@
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02de/live/76529760-f812-11f1-8073-15395a926516.jpg"/>
     </item>
     <item>
-      <title><![CDATA[Jamie Murray seeks Davis Cup captaincy but defers to Andy]]></title>
-      <description><![CDATA[Jamie Murray has confirms his interest in becoming Great Britain's Davis Cup captain but believes the job is probably "inspirational" brother Andy's to take should he ever decide he wants it.]]></description>
-      <link>https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o</guid>
-      <pubDate>Fri, 11 Dec 2026 16:01:46 GMT</pubDate>
-      <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/269e/live/1cbe1d80-f57b-11f1-9aeb-93c1e64a38f2.jpg"/>
+      <title><![CDATA[Former tennis chief banned for 18 years for match-fixing]]></title>
+      <description><![CDATA[A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament schedules.]]></description>
+      <link>https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o</guid>
+      <pubDate>Wed, 16 Dec 2026 06:02:35 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d0b/live/a9f373c0-f8a6-11f1-94a5-a7bbb50a8a75.jpg"/>
     </item>
     <item>
       <title><![CDATA[Raducanu set for Grand Slam return in Australia]]></title>
