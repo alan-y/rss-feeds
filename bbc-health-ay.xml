@@ -10,7 +10,7 @@
       <link>https://www.bbc.co.uk/news/health</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 02:38:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:30:35 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
@@ -248,6 +248,14 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d139/live/6d96ab70-f547-11f1-a11e-7d1d67700488.jpg"/>
     </item>
     <item>
+      <title><![CDATA[Ex-HGV driver makes support hub for couriers 'who keep Christmas moving']]></title>
+      <description><![CDATA[Peter McKenna, from Preston, says the Christmas films recognise those who "make Christmas possible".]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cjqll31npxkvo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjqll31npxkvo</guid>
+      <pubDate>Fri, 25 Dec 2026 07:49:44 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74cd/live/639b6100-fd59-11f1-83aa-1be806eb3ef7.jpg"/>
+    </item>
+    <item>
       <title><![CDATA[Theatre project shines the spotlight on ageism]]></title>
       <description><![CDATA[Project seeks people of different ages to challenge ageism in a show at Coventry’s Belgrade Theatre.]]></description>
       <link>https://www.bbc.co.uk/news/articles/cq0kk4r81jnmo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -270,14 +278,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6x291k9198go</guid>
       <pubDate>Wed, 09 Dec 2026 15:52:06 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065e/live/8b4fff40-b8c1-11f0-9350-555203861c0e.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[Got the winter itch? Here's why - and how to treat it ]]></title>
-      <description><![CDATA[Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv5y12pelzkro</guid>
-      <pubDate>Thu, 03 Dec 2026 11:22:38 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdc9/live/29d8f880-ef0b-11f1-bd44-5519a705eaf5.jpg"/>
     </item>
     <item>
       <title><![CDATA[More than £9bn lost to Covid fraud still to be recovered, MPs warn]]></title>
@@ -342,14 +342,6 @@
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv8ez69g3g8go</guid>
       <pubDate>Thu, 15 Oct 2026 11:02:17 GMT</pubDate>
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38d/live/79444630-a2a0-11f0-94eb-2d0a64a6f1c0.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[Meet the people offering mental health support at Spurs]]></title>
-      <description><![CDATA[BBC Sport finds out how Tottenham are providing mental health support to fans on matchday. ]]></description>
-      <link>https://www.bbc.co.uk/sport/football/videos/cq4gnngd14npo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/videos/cq4gnngd14npo</guid>
-      <pubDate>Sat, 19 Dec 2026 10:49:14 GMT</pubDate>
-      <media:thumbnail width="240" height="426" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28d3/live/5b7ace40-fadc-11f1-83aa-1be806eb3ef7.jpg"/>
     </item>
   </channel>
 </rss>
