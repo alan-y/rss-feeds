@@ -10,11 +10,27 @@
       <link>https://www.bbc.co.uk/news/health</link>
     </image>
     <generator>RSS for Node</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 01:19:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:21:30 GMT</lastBuildDate>
     <atom:link href="https://feeds.bbci.co.uk/news/health/rss.xml" rel="self" type="application/rss+xml"/>
     <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
     <language><![CDATA[en-gb]]></language>
     <ttl>15</ttl>
+    <item>
+      <title><![CDATA[Alcohol-related liver disease surges in over-60s in England, requiring more hospital care ]]></title>
+      <description><![CDATA[Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis. ]]></description>
+      <link>https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o</guid>
+      <pubDate>Mon, 28 Dec 2026 05:25:21 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg"/>
+    </item>
+    <item>
+      <title><![CDATA[Surprise sisters and epic adventures - five remarkable stories we heard this year]]></title>
+      <description><![CDATA[We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro</guid>
+      <pubDate>Mon, 28 Dec 2026 02:36:18 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbca/live/a4810570-97c0-11f1-9963-d1f200dff659.jpg"/>
+    </item>
     <item>
       <title><![CDATA[At least 14 elderly people killed in retirement home fire in Brazil]]></title>
       <description><![CDATA[A number of others were rescued from the facility in the southern Santa Catarina state, officials say.]]></description>
@@ -96,27 +112,11 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg"/>
     </item>
     <item>
-      <title><![CDATA[Girlfriend will help choose my new eyes, says blind BBC journalist after surgery]]></title>
-      <description><![CDATA[The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwdr117m45pvo</guid>
-      <pubDate>Fri, 18 Dec 2026 10:22:03 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg"/>
-    </item>
-    <item>
-      <title><![CDATA[Flu warning ahead of Christmas parties ]]></title>
-      <description><![CDATA[Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.]]></description>
-      <link>https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjn500kqv4l5o</guid>
-      <pubDate>Thu, 17 Dec 2026 13:38:04 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e5/live/99a79860-fa19-11f1-a380-ff5aea4ad335.jpg"/>
-    </item>
-    <item>
       <title><![CDATA[Parents urged to swap screens for balls and bats or risk skills crisis]]></title>
       <description><![CDATA[Children are missing out on movement skills that could affect their long-term health, experts say.]]></description>
       <link>https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqrmm2492pgeo</guid>
-      <pubDate>Sun, 27 Dec 2026 21:37:11 GMT</pubDate>
+      <pubDate>Mon, 28 Dec 2026 07:33:01 GMT</pubDate>
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2ed/live/39b46660-0142-11f2-a84a-8b8cbb0ee789.jpg"/>
     </item>
     <item>
@@ -208,6 +208,14 @@
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c68/live/efd847f0-7c76-11f1-917a-91e958a7e786.jpg"/>
     </item>
     <item>
+      <title><![CDATA[Why I have travelled to India for endometriosis treatment]]></title>
+      <description><![CDATA[Yoganshi Bhatt is seeking private treatment at a hospital that specialises in women's health.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/ckq6ee660yqeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckq6ee660yqeo</guid>
+      <pubDate>Mon, 28 Dec 2026 06:20:32 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cac7/live/fab1df70-fae2-11f1-9a3b-5d1eca5dc5f4.jpg"/>
+    </item>
+    <item>
       <title><![CDATA[Health strategy to ensure women 'are listened to']]></title>
       <description><![CDATA[The strategy admits the area has not always been addressed well, but aims to give women better care.]]></description>
       <link>https://www.bbc.co.uk/news/articles/cmly77yjwxz2o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -240,12 +248,12 @@
       <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b2a/live/c4a9bfa0-f3c2-11f1-aa6d-cfaee771ca81.jpg"/>
     </item>
     <item>
-      <title><![CDATA['Supply disruptions' to some HRT products ]]></title>
-      <description><![CDATA[The Department of Health said it understands "the impact medicine shortages can have on patients but wants to assure patients affected that a wide range of HRT medications remain available". ]]></description>
-      <link>https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo</guid>
-      <pubDate>Fri, 11 Dec 2026 15:31:53 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d139/live/6d96ab70-f547-11f1-a11e-7d1d67700488.jpg"/>
+      <title><![CDATA[Calls for more work on long-term island wellbeing]]></title>
+      <description><![CDATA[Kate Wright plans to hear from different communities as part of her work with Island of Longevity.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo</guid>
+      <pubDate>Mon, 28 Dec 2026 07:30:00 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a61f/live/38d4c600-fb06-11f1-a65e-c357c97eeb8b.jpg"/>
     </item>
     <item>
       <title><![CDATA[Ex-HGV driver makes support hub for couriers 'who keep Christmas moving']]></title>
@@ -272,12 +280,12 @@
       <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97b0/live/635e0e70-f649-11f1-998e-cbcd9eefb829.png"/>
     </item>
     <item>
-      <title><![CDATA[Third of adults struggle financially, survey says]]></title>
-      <description><![CDATA[A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%). ]]></description>
-      <link>https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6x291k9198go</guid>
-      <pubDate>Wed, 09 Dec 2026 15:52:06 GMT</pubDate>
-      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065e/live/8b4fff40-b8c1-11f0-9350-555203861c0e.jpg"/>
+      <title><![CDATA[Flu warning ahead of Christmas parties ]]></title>
+      <description><![CDATA[Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.]]></description>
+      <link>https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjn500kqv4l5o</guid>
+      <pubDate>Thu, 17 Dec 2026 13:38:04 GMT</pubDate>
+      <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e5/live/99a79860-fa19-11f1-a380-ff5aea4ad335.jpg"/>
     </item>
     <item>
       <title><![CDATA[More than £9bn lost to Covid fraud still to be recovered, MPs warn]]></title>
